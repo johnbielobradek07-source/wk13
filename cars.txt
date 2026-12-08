@@ -1,0 +1,10 @@
+Index 0: Make = Bugatti, Model = Divo, MSRP = $100000
+Index 1: Make = Ferrari, Model = 275, MSRP = $72000
+Index 2: Make = Ford, Model = F-150, MSRP = $35000
+Index 3: Make = BMW, Model = SUV, MSRP = $60000
+Index 4: Make = Mercedes, Model = EQE, MSRP = $57000
+Index 5: Make = Audi, Model = A5, MSRP = $38000
+Index 6: Make = Nissan, Model = Altima, MSRP = $24000
+Index 7: Make = Chevrolet, Model = Malibu, MSRP = $26000
+Index 8: Make = Jeep, Model = Grand Cherokee, MSRP = $32000
+Index 9: Make = Lexus, Model = ES, MSRP = $30000
